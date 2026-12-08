@@ -1,0 +1,16 @@
+html {
+    background-color: rgb(12, 9, 37);
+}
+
+header a {
+    min-height: 4vh;
+    color: aliceblue;
+    background-color: rgb(60, 136, 89);
+}
+
+header {
+    display: flex;
+    text-align: center;
+    background-color: rgb(20, 85, 63);
+    min-height: 5vh;
+}
