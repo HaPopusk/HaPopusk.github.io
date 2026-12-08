@@ -1,5 +1,5 @@
 html {
-    background-color: rgb(12, 9, 37);
+    background-color: rgb(13, 13, 17);
     color: antiquewhite;
 }
 
@@ -9,6 +9,7 @@ header a {
     background-color: rgb(60, 136, 89);
     margin: None;
     padding: 0.7em;
+    border-radius: 1rem;
     font-size: 130%;
     padding: None;
     text-decoration: none;
@@ -25,6 +26,7 @@ header a:first {
 
 header {
     margin-bottom: 1vh;
+    border-radius: 1rem;
     display: flex;
     padding: 1vh;
     align-items: center;
@@ -45,4 +47,30 @@ header {
 
 .main-text p {
     color: black;
+}
+
+.grid-header {
+    border-radius: 1rem;
+    padding: 0.4rem 1rem;
+    margin: 0.5rem;
+    background-color: rgb(39, 42, 49);
+}
+
+.grid {
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+}
+
+.grid > * {
+    background-color: rgb(39, 42, 49);
+    border-radius: 0.7rem;
+    padding: 0.4rem 1rem;
+    text-decoration-style: none;
+    margin: 0.2rem 0.5rem;
+}
+
+.root {
+    background-color: rgb(23, 25, 29);
+    padding: 1rem;
+    border-radius: 1rem;
 }

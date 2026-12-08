@@ -10,5 +10,37 @@
             <a href="index.html">Main</a>
             <a href="repos.html">My repositories</a>
         </header>
+        <div class="root">
+            <div class="grid-header">
+                <p>Заглушка</p>
+            </div>
+            <div class="grid" id="grid">
+                <p>Ничего нет...</p>
+            </div>
+        </div>
     </body>
+    <script>
+        const APIURL = "https://api.github.com/users/hapopusk/repos";
+        const GRID = document.getElementById("grid");
+        let response;
+
+        fetchAndRender();
+
+        async function fetchAndRender() {
+            let response = await fetch(APIURL);
+            GRID.innerHTML = ""
+            if (response.ok) {
+                let json = await response.json();
+                // console.log(json)
+                for (key in json) {
+                    GRID.innerHTML += "<div>" + json[key]["name"] + "</div>" 
+                    // console.log(json[key]["name"]);
+
+                }
+            } else {
+                alert("HTTP error:" + response.status)
+            }
+            
+        }
+    </script>
 </html>
