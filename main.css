@@ -61,12 +61,25 @@ header {
     grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
 }
 
-.grid > * {
+.grid div {
     background-color: rgb(39, 42, 49);
     border-radius: 0.7rem;
-    padding: 0.4rem 1rem;
+    padding: 1rem 1rem;
     text-decoration-style: none;
     margin: 0.2rem 0.5rem;
+}
+
+.grid p {
+    margin-top: 0;
+}
+
+.grid a {
+    background-color: rgb(54, 177, 74);
+    color: azure;
+    padding: 0.3rem;
+    text-decoration: none;
+    border: 0;
+    border-radius: 1rem;
 }
 
 .root {
