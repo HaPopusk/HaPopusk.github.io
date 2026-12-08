@@ -12,6 +12,15 @@ header a {
     font-size: 130%;
     padding: None;
     text-decoration: none;
+    margin-left: 0.3em;
+}
+
+header a:hover {
+    background-color: rgb(62, 105, 95);
+}
+
+header a:first {
+    margin-left: 0;
 }
 
 header {
