@@ -3,14 +3,21 @@ html {
 }
 
 header a {
+    display: inline-block;
     min-height: 4vh;
     color: aliceblue;
     background-color: rgb(60, 136, 89);
+    margin: 0.5vh;
+}
+
+body {
+    background: red !important;
 }
 
 header {
     display: flex;
-    text-align: center;
+    align-items: center;
+    justify-content: center;
     background-color: rgb(20, 85, 63);
     min-height: 5vh;
 }
